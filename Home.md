@@ -1,7 +1,7 @@
 # 2020 new postgraduate in finance!
 以下是我的研究生导师推荐的金融期刊，中文期刊通过RSS订阅（[APP: Rolly](https://www.coolapk.com/apk/239500/?ref=appinn)）获取最新信息，RSS订阅源来自中国知网，英文期刊通过APP(Researcher)获取最新文章。
 ### 中文金融期刊
-1.经济研究，RSS：http://rss.cnki.net/kns/rss.aspx?Journal=JJYJ&Virtual=knavi
+1.经济研究，RSS：http://rss.cnki.net/kns/rss.aspx?Journal=JJYJ&Virtual=knavi  
 2.管理世界，RSS：http://rss.cnki.net/kns/rss.aspx?Journal=GLSJ&Virtual=knavi
 3.金融研究，RSS：http://rss.cnki.net/kns/rss.aspx?Journal=JRYJ&Virtual=knavi
 4.世界经济，RSS：http://rss.cnki.net/kns/rss.aspx?Journal=SJJJ&Virtual=knavi
